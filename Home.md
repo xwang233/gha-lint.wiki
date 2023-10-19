@@ -1,6 +1,5 @@
 CI bot commands:
 ```
-
 Usage: <main class> [options]
   Options:
     --codegen
